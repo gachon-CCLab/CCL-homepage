@@ -329,7 +329,7 @@
                       "tag": "a",
                       "attrs": {
                         "data-photo": "korea-data-science-2026-11-13",
-                        "href": "assets/gallery/2026-11-13-korea-data-science-conference/06.jpg",
+                        "href": "assets/gallery/2026-11-13-korea-data-science-conference/07.jpg",
                         "data-photo-index": "3"
                       },
                       "children": [
@@ -337,6 +337,64 @@
                           "tag": "img",
                           "attrs": {
                             "alt": "2026.11.13 Korea Data Science Conference — Photo 4",
+                            "decoding": "async",
+                            "loading": "lazy",
+                            "src": "assets/gallery/2026-11-13-korea-data-science-conference/07-thumb.jpg",
+                            "width": "720",
+                            "height": "960"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "figure",
+                  "attrs": {
+                    "class": "media"
+                  },
+                  "children": [
+                    {
+                      "tag": "a",
+                      "attrs": {
+                        "data-photo": "korea-data-science-2026-11-13",
+                        "href": "assets/gallery/2026-11-13-korea-data-science-conference/08.jpg",
+                        "data-photo-index": "4"
+                      },
+                      "children": [
+                        {
+                          "tag": "img",
+                          "attrs": {
+                            "alt": "2026.11.13 Korea Data Science Conference — Photo 5",
+                            "decoding": "async",
+                            "loading": "lazy",
+                            "src": "assets/gallery/2026-11-13-korea-data-science-conference/08-thumb.jpg",
+                            "width": "540",
+                            "height": "960"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "figure",
+                  "attrs": {
+                    "class": "media"
+                  },
+                  "children": [
+                    {
+                      "tag": "a",
+                      "attrs": {
+                        "data-photo": "korea-data-science-2026-11-13",
+                        "href": "assets/gallery/2026-11-13-korea-data-science-conference/06.jpg",
+                        "data-photo-index": "5"
+                      },
+                      "children": [
+                        {
+                          "tag": "img",
+                          "attrs": {
+                            "alt": "2026.11.13 Korea Data Science Conference — Photo 6",
                             "decoding": "async",
                             "loading": "lazy",
                             "src": "assets/gallery/2026-11-13-korea-data-science-conference/06-thumb.jpg",
@@ -5622,8 +5680,16 @@
         "alt": "2026.11.13 Korea Data Science Conference — Photo 3"
       },
       {
-        "src": "assets/gallery/2026-11-13-korea-data-science-conference/06.jpg",
+        "src": "assets/gallery/2026-11-13-korea-data-science-conference/07.jpg",
         "alt": "2026.11.13 Korea Data Science Conference — Photo 4"
+      },
+      {
+        "src": "assets/gallery/2026-11-13-korea-data-science-conference/08.jpg",
+        "alt": "2026.11.13 Korea Data Science Conference — Photo 5"
+      },
+      {
+        "src": "assets/gallery/2026-11-13-korea-data-science-conference/06.jpg",
+        "alt": "2026.11.13 Korea Data Science Conference — Photo 6"
       }
     ]
   }
