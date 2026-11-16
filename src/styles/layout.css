@@ -5,6 +5,21 @@
   z-index: 20;
   backdrop-filter: blur(14px);
 }
+/* The host page supplies navigation when this website is embedded. */
+html.is-embedded {
+  scroll-padding-top: 20px;
+}
+.is-embedded .site-header {
+  display: none;
+}
+.is-embedded [id] {
+  scroll-margin-top: 20px;
+}
+.is-embedded .reading-index,
+.is-embedded .year-index {
+  top: 20px;
+  max-height: calc(100dvh - 40px);
+}
 .brand-row {
   height: 82px;
   display: flex;

@@ -6,6 +6,10 @@ import "./styles/index.css";
 async function start() {
   const root = document.getElementById("root");
   if (!root) throw new Error("CCL root element is missing.");
+  document.documentElement.classList.toggle(
+    "is-embedded",
+    window.self !== window.top,
+  );
   const { page, default: Page } =
     await pageModules[resolvePage(window.location.pathname)]();
   document.documentElement.classList.add("js");
