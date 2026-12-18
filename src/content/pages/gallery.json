@@ -223,6 +223,184 @@
           "tag": "section",
           "attrs": {
             "class": "document-block gallery-album",
+            "id": "waterdeal-workshop-2026-12-15"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "media-grid"
+              },
+              "children": [
+                {
+                  "tag": "figure",
+                  "attrs": {
+                    "class": "media media-wide"
+                  },
+                  "children": [
+                    {
+                      "tag": "a",
+                      "attrs": {
+                        "data-photo": "waterdeal-workshop-2026-12-15",
+                        "href": "assets/gallery/2026-12-15-waterdeal-workshop/01.jpg",
+                        "data-photo-index": "0"
+                      },
+                      "children": [
+                        {
+                          "tag": "img",
+                          "attrs": {
+                            "alt": "2026.12.15 WATERDEAL Workshop — Group photo at Gachon University",
+                            "decoding": "async",
+                            "loading": "lazy",
+                            "src": "assets/gallery/2026-12-15-waterdeal-workshop/01-thumb.jpg",
+                            "width": "960",
+                            "height": "540"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "figure",
+                  "attrs": {
+                    "class": "media"
+                  },
+                  "children": [
+                    {
+                      "tag": "a",
+                      "attrs": {
+                        "data-photo": "waterdeal-workshop-2026-12-15",
+                        "href": "assets/gallery/2026-12-15-waterdeal-workshop/02.jpg",
+                        "data-photo-index": "1"
+                      },
+                      "children": [
+                        {
+                          "tag": "img",
+                          "attrs": {
+                            "alt": "2026.12.15 WATERDEAL Workshop — Opening remarks and workshop agenda",
+                            "decoding": "async",
+                            "loading": "lazy",
+                            "src": "assets/gallery/2026-12-15-waterdeal-workshop/02-thumb.jpg",
+                            "width": "960",
+                            "height": "540"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "figure",
+                  "attrs": {
+                    "class": "media"
+                  },
+                  "children": [
+                    {
+                      "tag": "a",
+                      "attrs": {
+                        "data-photo": "waterdeal-workshop-2026-12-15",
+                        "href": "assets/gallery/2026-12-15-waterdeal-workshop/03.jpg",
+                        "data-photo-index": "2"
+                      },
+                      "children": [
+                        {
+                          "tag": "img",
+                          "attrs": {
+                            "alt": "2026.12.15 WATERDEAL Workshop — Overview of the WATERDEAL project",
+                            "decoding": "async",
+                            "loading": "lazy",
+                            "src": "assets/gallery/2026-12-15-waterdeal-workshop/03-thumb.jpg",
+                            "width": "960",
+                            "height": "540"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "figure",
+                  "attrs": {
+                    "class": "media"
+                  },
+                  "children": [
+                    {
+                      "tag": "a",
+                      "attrs": {
+                        "data-photo": "waterdeal-workshop-2026-12-15",
+                        "href": "assets/gallery/2026-12-15-waterdeal-workshop/04.jpg",
+                        "data-photo-index": "3"
+                      },
+                      "children": [
+                        {
+                          "tag": "img",
+                          "attrs": {
+                            "alt": "2026.12.15 WATERDEAL Workshop — Federated learning for water leak detection",
+                            "decoding": "async",
+                            "loading": "lazy",
+                            "src": "assets/gallery/2026-12-15-waterdeal-workshop/04-thumb.jpg",
+                            "width": "960",
+                            "height": "540"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "figure",
+                  "attrs": {
+                    "class": "media"
+                  },
+                  "children": [
+                    {
+                      "tag": "a",
+                      "attrs": {
+                        "data-photo": "waterdeal-workshop-2026-12-15",
+                        "href": "assets/gallery/2026-12-15-waterdeal-workshop/05.jpg",
+                        "data-photo-index": "4"
+                      },
+                      "children": [
+                        {
+                          "tag": "img",
+                          "attrs": {
+                            "alt": "2026.12.15 WATERDEAL Workshop — FedOps demo for residual chlorine forecasting",
+                            "decoding": "async",
+                            "loading": "lazy",
+                            "src": "assets/gallery/2026-12-15-waterdeal-workshop/05-thumb.jpg",
+                            "width": "960",
+                            "height": "540"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "\n",
+            {
+              "tag": "div",
+              "attrs": {
+                "class": "prose"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "attrs": {},
+                  "children": [
+                    "2026.12.15 WATERDEAL Workshop"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "section",
+          "attrs": {
+            "class": "document-block gallery-album",
             "id": "korea-data-science-2026-11-13"
           },
           "children": [
@@ -5128,6 +5306,28 @@
     }
   ],
   "photos": {
+    "waterdeal-workshop-2026-12-15": [
+      {
+        "src": "assets/gallery/2026-12-15-waterdeal-workshop/01.jpg",
+        "alt": "2026.12.15 WATERDEAL Workshop — Group photo at Gachon University"
+      },
+      {
+        "src": "assets/gallery/2026-12-15-waterdeal-workshop/02.jpg",
+        "alt": "2026.12.15 WATERDEAL Workshop — Opening remarks and workshop agenda"
+      },
+      {
+        "src": "assets/gallery/2026-12-15-waterdeal-workshop/03.jpg",
+        "alt": "2026.12.15 WATERDEAL Workshop — Overview of the WATERDEAL project"
+      },
+      {
+        "src": "assets/gallery/2026-12-15-waterdeal-workshop/04.jpg",
+        "alt": "2026.12.15 WATERDEAL Workshop — Federated learning for water leak detection"
+      },
+      {
+        "src": "assets/gallery/2026-12-15-waterdeal-workshop/05.jpg",
+        "alt": "2026.12.15 WATERDEAL Workshop — FedOps demo for residual chlorine forecasting"
+      }
+    ],
     "gallery": [
       {
         "src": "assets/archive/886a371e30329ba8ce6c.jpg",

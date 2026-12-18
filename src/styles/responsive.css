@@ -349,6 +349,12 @@
   .gallery-album .media-grid img {
     height: 235px;
   }
+  .gallery-album .media-grid .media-wide {
+    grid-column: 1 / -1;
+  }
+  .gallery-album .media-grid .media-wide img {
+    height: auto;
+  }
   .contact-layout {
     grid-template-columns: 1fr;
     gap: 32px;
