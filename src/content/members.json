@@ -60,8 +60,20 @@
     "photo": "assets/archive/043888009631e61b499b.jpg"
   },
   {
-    "id": "person-6",
+    "id": "person-21",
     "order": 6,
+    "name": "WooJuDo",
+    "status": "Bachelor's Degree",
+    "department": "Department of IT Convergence Engineering Cloud Engineering",
+    "email": "dowooju13@gachon.ac.kr",
+    "notes": [],
+    "links": [],
+    "membership": "current",
+    "photo": "assets/wooju-do.jpg"
+  },
+  {
+    "id": "person-6",
+    "order": 7,
     "name": "Mohamed Jismy Akeel",
     "status": "Master's Graduation",
     "department": "Department of IT Convergence Engineering Computer Engineering",
@@ -73,7 +85,7 @@
   },
   {
     "id": "person-7",
-    "order": 7,
+    "order": 8,
     "name": "SeongJin Jo",
     "status": "Bachelor's Degree",
     "department": "Department of IT Convergence Engineering Computer Engineering",
@@ -85,7 +97,7 @@
   },
   {
     "id": "person-8",
-    "order": 8,
+    "order": 9,
     "name": "YongGyom Kim",
     "status": "Master's Graduation",
     "department": "Department of IT Convergence Engineering Software Engineering",
@@ -97,7 +109,7 @@
   },
   {
     "id": "person-9",
-    "order": 9,
+    "order": 10,
     "name": "RiRa Kang",
     "status": "Master's Graduation",
     "department": "Department of IT Convergence Engineering Computer Engineering",
@@ -109,7 +121,7 @@
   },
   {
     "id": "person-10",
-    "order": 10,
+    "order": 11,
     "name": "TaeHo Hwang",
     "status": "Ph.D.",
     "department": "Department of IT Convergence Engineering Computer Engineering",
@@ -121,7 +133,7 @@
   },
   {
     "id": "person-11",
-    "order": 11,
+    "order": 12,
     "name": "RUZALIEV RAKHMIDDIN",
     "status": "Master's Graduation",
     "department": "Department of IT Convergence Engineering Computer Engineering",
@@ -133,7 +145,7 @@
   },
   {
     "id": "person-12",
-    "order": 12,
+    "order": 13,
     "name": "JinSoo Kim",
     "status": "Master's Graduation",
     "department": "Department of IT Convergence Engineering Computer Engineering",
@@ -147,7 +159,7 @@
   },
   {
     "id": "person-13",
-    "order": 13,
+    "order": 14,
     "name": "SeMo Yang",
     "status": "Master's Graduation",
     "department": "Department of IT Convergence Engineering Computer Engineering",
@@ -159,7 +171,7 @@
   },
   {
     "id": "person-14",
-    "order": 14,
+    "order": 15,
     "name": "SeMin Hyun",
     "status": "Master's Graduation",
     "department": "Department of IT Convergence Engineering Computer Engineering",
@@ -171,7 +183,7 @@
   },
   {
     "id": "person-15",
-    "order": 15,
+    "order": 16,
     "name": "YUSUBOV FARKHOD",
     "status": "Master's Graduation",
     "department": "Department of IT Convergence Engineering Computer Engineering",
@@ -183,7 +195,7 @@
   },
   {
     "id": "person-16",
-    "order": 16,
+    "order": 17,
     "name": "하 늘",
     "status": "Master's Completion",
     "department": "Department of IT Convergence Engineering Computer Engineering",
@@ -195,7 +207,7 @@
   },
   {
     "id": "person-17",
-    "order": 17,
+    "order": 18,
     "name": "JuHui Lee",
     "status": "Master's Completion",
     "department": "Department of IT Convergence Engineering Computer Engineering",
@@ -207,7 +219,7 @@
   },
   {
     "id": "person-18",
-    "order": 18,
+    "order": 19,
     "name": "YUNUSOV ODILKHON",
     "status": "Master's Completion",
     "department": "Department of IT Convergence Engineering Computer Engineering",
@@ -219,7 +231,7 @@
   },
   {
     "id": "person-19",
-    "order": 19,
+    "order": 20,
     "name": "JaeHwan Kim",
     "status": "Bachelor's Graduation",
     "department": "Department of IT Convergence Engineering Computer Engineering",
@@ -231,7 +243,7 @@
   },
   {
     "id": "person-20",
-    "order": 20,
+    "order": 21,
     "name": "JiHwan Moon",
     "status": "Bachelor's Graduation",
     "department": "Department of IT Convergence Engineering Computer Engineering",

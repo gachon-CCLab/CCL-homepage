@@ -124,13 +124,13 @@ def main():
     checks['fragments'] = fragments
     checks['members'] = len(docs['members.html'].select('.person'))
     checks['seminars'] = len(docs['cloud-seminar.html'].select('.seminar'))
-    assert_ok(checks['members'] == 20, 'Expected 20 member records')
+    assert_ok(checks['members'] == 21, 'Expected 21 member records')
     current_emails = [a['href'].removeprefix('mailto:') for a in docs['members.html'].select('#current-members .person-email[href^="mailto:"]')]
-    expected_current_emails = ['qq490800573@gmail.com', 'bvnm0121@gachon.ac.kr', 'z8086486@gachon.ac.kr', 'wlsdyd5373@gachon.ac.kr', 'whalstn21@gachon.ac.kr']
+    expected_current_emails = ['qq490800573@gmail.com', 'bvnm0121@gachon.ac.kr', 'z8086486@gachon.ac.kr', 'wlsdyd5373@gachon.ac.kr', 'whalstn21@gachon.ac.kr', 'dowooju13@gachon.ac.kr']
     current_count = len(docs['members.html'].select('#current-members .person'))
     former_count = len(docs['members.html'].select('#former-members .person'))
-    assert_ok(current_emails == expected_current_emails, 'Current Members must match the five user-confirmed email addresses in order')
-    assert_ok(current_count == 5 and former_count == 15, 'Expected 5 current and 15 former members')
+    assert_ok(current_emails == expected_current_emails, 'Current Members must match the six user-confirmed email addresses in order')
+    assert_ok(current_count == 6 and former_count == 15, 'Expected 6 current and 15 former members')
     assert_ok(len(docs['members.html'].select('hr.member-divider')) == 1, 'Current/former member separator missing')
     checks['member_groups'] = {'current': current_count, 'former': former_count, 'current_emails': current_emails, 'separator': True}
     assert_ok(checks['seminars'] == 6, 'Expected 6 seminars')

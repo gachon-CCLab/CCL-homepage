@@ -77,6 +77,6 @@ releases/             배포 ZIP (Git 제외)
 
 기존 `index.html`, `members.html`, `research-2025.html` 등의 URL과 문서 앵커를 유지합니다. `ccl-introduction.html`과 `department.html`은 이미지·폰트·스타일을 내장한 **각각 HTML 파일 하나**로 계속 제공됩니다. 영상 및 React 상호작용은 HTTP 미리보기로 확인하세요.
 
-현재 멤버 5명·이전 멤버 15명, 구분선·상단 바로가기, 원본 사진·영상·자료 링크, 기존 영문 내용을 유지했습니다. 전환 전후 13개 문서의 본문·이미지·영상·앵커 일치 결과는 `qa/react-preservation.json`에 기록합니다.
+현재 멤버 6명·이전 멤버 15명, 구분선·상단 바로가기, 원본 사진·영상·자료 링크, 기존 영문 내용을 유지했습니다. 전환 전후 13개 문서의 본문·이미지·영상·앵커 일치 결과는 `qa/react-preservation.json`에 기록합니다.
 
 구조 설명은 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), 내용 보존 기준은 [docs/CONTENT.md](docs/CONTENT.md), 라이선스는 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)를 참고하세요.
