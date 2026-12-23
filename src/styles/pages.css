@@ -336,6 +336,7 @@ th {
   margin-top: 7px;
 }
 .person-department {
+  white-space: pre-line;
   color: var(--muted);
   font-size: 13px;
   line-height: 1.8;
